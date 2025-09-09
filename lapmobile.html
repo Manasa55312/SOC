@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subway</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+    .top-bar {
+      background-color: #006633;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 20px;
+      font-size: 14px;
+    }
+    .top-bar a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+    header .logo img {
+      height: 45px;
+    }
+    nav.main-nav {
+      display: flex;
+      gap: 25px;
+    }
+    nav.main-nav a {
+      text-decoration: none;
+      color: #006633;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav.main-nav a:hover {
+      color: #ffcc00;
+    }
+    .hero {
+      background: url('burger.png') no-repeat center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: auto;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero a.cta {
+      background: #ffcc00;
+      color: #006633;
+      padding: 14px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 25px;
+      transition: 0.3s;
+      font-size: 1.1rem;
+    }
+    .hero a.cta:hover {
+      background: #006633;
+      color: #fff;
+    }
+    footer {
+      background: #006633;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    @media (max-width: 768px) {
+      nav.main-nav {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div>India • Deals</div>
+    <div>
+      <a href="#">Contact Us</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+  <header>
+    <div class="logo">
+      <img src="subway2.png" alt="Subway Logo">
+    </div>
+    <nav class="main-nav">
+      <a href="#">Menu</a>
+      <a href="#">Order</a>
+      <a href="#">Locations</a>
+      <a href="#">Offers</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Fresh. Fast. Delicious.</h1>
+      <p>Customize your sub your way. Fresh ingredients, every time!</p>
+      <a href="#" class="cta">Order Now</a>
+    </div>
+  </section>
+  <footer>
+    <p>
+      <a href="#">Privacy Policy</a> | 
+      <a href="#">Terms & Conditions</a> | 
+      <a href="#">Contact</a>
+    </p>
+    <p>© 2025 Subway India. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

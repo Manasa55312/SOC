@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background:lavenderblush;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      width: 90%;
+      max-width: 600px;
+      background: rgb(17, 205, 234);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgb(214, 16, 16);
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10px;
+      margin: 12px 0;
+      align-items: center;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, select {
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: blue;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background:aquamarine;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background:coral;
+    }
+
+    /* Responsive design */
+    @media(max-width:600px) {
+      .row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Student Registration</h2>
+    <form>
+      <div class="row">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="row">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="row">
+        <label for="course">Course:</label>
+        <select id="course" name="course" required>
+          <option value="">--Select Course--</option>
+          <option value="btech">B.Tech</option>
+          <option value="mba">M.Tech</option>
+          <option value="mca">MBA</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label>Gender:</label>
+        <div>
+          <input type="radio" id="male" name="gender" value="Male" required> Male
+          <input type="radio" id="female" name="gender" value="Female" required> Female
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <div class="row">
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" id="confirm" name="confirm" required>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
